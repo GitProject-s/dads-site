@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal do Pai</title>
+    <link rel="stylesheet" href="css/styles-index.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <h1>Bem-vindo, Papai!</h1>
+            <p class="subtitle">Por favor entre na sua conta.</p>
+            
+            <form class="login-form" id="loginForm" action="#" method="POST">
+                <div class="input-group">
+                    <label for="username">Usuário</label>
+                    <input type="text" id="username" name="username" placeholder="Digite o seu usuário" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="password">Senha</label>
+                    <input type="password" id="password" name="password" placeholder="Digite a sua senha" required>
+                </div>
+                
+                <div class="terms-container">
+                    <label class="checkbox-container">
+                        <input type="checkbox" name="terms" required>
+                        <span class="checkmark"></span> Eu li e aceito os&nbsp; <a href="termos-de-uso.html" class="terms-link"> <strong><u>Termos de Uso</u> </strong> </a>.
+                    </label>
+                </div>
+                
+                <button type="submit" class="login-btn">Entrar</button>
+                <div id="successMessage" class="success-message"></div>
+            </form>
+        </div>
+    </div>
+    
+    <script src="js/index.js"></script>
+</body>
+</html>

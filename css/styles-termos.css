@@ -1,0 +1,63 @@
+/* Terms of Use Page Styles */
+.terms-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.terms-container h1 {
+    color: #2c3e50;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.terms-container h2 {
+    color: #34495e;
+    margin: 25px 0 15px 0;
+    font-size: 20px;
+}
+
+.terms-container p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.terms-container ul {
+    color: #555;
+    margin-left: 30px;
+    margin-bottom: 15px;
+}
+
+.terms-container li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 30px;
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    .terms-container {
+        margin: 20px;
+        padding: 20px;
+    }
+    
+    .terms-container h1 {
+        font-size: 24px;
+    }
+}
